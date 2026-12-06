@@ -1,4 +1,6 @@
 // Edit this file to change what the site shows. Screenshots: drop files into public/images with the names below.
+const base = import.meta.env.BASE_URL;
+
 export const profile = {
   name: 'Srikanth Jangeti',
   title: 'Full Stack Developer | React.js & Node.js | CSE (AI & ML)',
@@ -8,8 +10,8 @@ export const profile = {
   email: 'jangitisrikanthmudhiraj@gmail.com',
   linkedin: 'https://www.linkedin.com/in/srikanth-jangeti-a3196b215/',
   github: 'https://github.com/Osm134',
-  resume: '/Srikanth_Jangeti_Resume.pdf',
-  photo: '/images/srikanth.jpg',
+  resume: `${base}Srikanth_Jangeti_Resume.pdf`,
+  photo: `${base}images/srikanth.jpg`,
 };
 
 export const stats = [
@@ -24,7 +26,7 @@ export const summary = `Full Stack Developer with 8 months of hands-on experienc
 export const featured = [
   {
     title: 'VJC Overseas HRMS',
-    image: '/images/hrms.jpg',
+    image: `${base}images/hrms.jpg`,
     desc: 'Production HRMS for a multi-branch organization (Hyderabad and Bangalore) covering employee management, attendance, leave, break tracking, and payroll. Unified 3 applications (HRMS, Invoice, OPS) into a single portal using JWT-based SSO.',
     tags: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'JWT', 'SSO', 'RBAC', 'PM2', 'Nginx'],
     part: 'Developed and deployed production HRMS, unified 3 applications into single portal with JWT-based SSO, integrated Meta lead sources into Invoice/CRM with round-robin assignment, built complete React.js frontend of OPS portal, implemented on-page SEO, built automated PDF generation using Puppeteer, and deployed with Hostinger, PM2, Nginx.',
@@ -32,7 +34,7 @@ export const featured = [
   },
   {
     title: 'VJC Invoice & CRM Platform',
-    image: '/images/invoice-crm.jpg',
+    image: `${base}images/invoice-crm.jpg`,
     desc: 'Invoicing and CRM system with lead management and assignment, integrated within the HRMS portal for unified operations.',
     tags: ['React', 'SSO', 'REST APIs', 'Token auth'],
     part: 'Developed frontend integrated with HRMS, implemented SSO token authentication connecting to live backend, built admin workflows for one-click employee creation matched by email and employee ID.',
@@ -40,7 +42,7 @@ export const featured = [
   },
   {
     title: 'OPS Portal Integration',
-    image: '/images/ops.jpg',
+    image: `${base}images/ops.jpg`,
     desc: 'Operations portal handling leads, audit trails, cases, and reports with frontend embedded in HRMS.',
     tags: ['SSO', 'Frontend', 'Postman', 'Hostinger', 'Git'],
     part: 'Built frontend with SSO token login, implemented admin one-click employee access, tested APIs using Postman, deployed on Hostinger with Git version control.',
@@ -51,7 +53,7 @@ export const featured = [
 export const more = [
   {
     title: 'VUTKALA Global',
-    image: '/images/vutkala.jpg',
+    image: `${base}images/vutkala.jpg`,
     desc: 'Full-stack recruitment platform with dedicated experiences for Job Seekers, Recruiters, and Administrators. Developed REST APIs and deployed independently on Hostinger with domain configuration.',
     tags: ['React.js', 'Node.js', 'PostgreSQL'],
     part: 'Built full-stack recruitment platform, developed REST APIs, deployed independently on Hostinger with domain configuration. Developed Technology Services, Solutions, and Jobs & Recruitment pages with role-based access.',
@@ -60,7 +62,7 @@ export const more = [
   },
   {
     title: 'Elyon Global Technology Platform',
-    image: '/images/elyon.jpg',
+    image: `${base}images/elyon.jpg`,
     desc: 'Responsive technology and workforce consulting platform with reusable React.js components integrated with Node.js/Express.js backend APIs. Deployed on GoDaddy.',
     tags: ['React.js', 'Node.js', 'Express.js', 'REST APIs', 'GoDaddy'],
     part: 'Developed and deployed responsive technology and workforce consulting platform with reusable React.js components integrated with Node.js/Express.js backend APIs. Implemented responsive UI layouts and service and recruitment workflows. Deployed on GoDaddy.',
@@ -69,7 +71,7 @@ export const more = [
   },
   {
     title: 'HITS AI & ML Department Website',
-    image: '/images/hits-aiml.jpg',
+    image: `${base}images/hits-aiml.jpg`,
     desc: 'Academic project: full-featured department website for Holy Mary Institute of Technology & Sciences with complete CRUD operations for content management.',
     tags: ['React', 'Node.js', 'Express.js', 'PostgreSQL'],
     part: 'React component development, CRUD REST API implementation, and PostgreSQL database integration.',
