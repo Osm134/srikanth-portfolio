@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { Reveal, CountUp, Media } from './ui';
 import { profile, stats, summary, featured, more, steps, skills, aiTopics, tech, experience, education, achievements } from '../data';
 
-const headline = 'Full Stack Developer | React.js & Node.js'.split(' ');
+const headline = 'I build and ship production web apps.'.split(' ');
 
 export function Hero() {
   const { scrollY } = useScroll();
@@ -13,7 +13,7 @@ export function Hero() {
     <section className="hero w" id="top" style={{ opacity }}>
       <div className="hero-text">
         <motion.p className="avail" initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.2, duration: 0.6 }}>
-          <span className="pulse" />Seeking full-time opportunities in {profile.location}
+          <span className="pulse" />{profile.availability}
         </motion.p>
         <motion.p className="contact-info" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.8, duration: 0.6 }}>
           {profile.phone} | {profile.email}
@@ -90,7 +90,7 @@ export function Work() {
     <section id="work" className="section w">
       <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Projects</motion.h2>
       <motion.p className="intro" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.1 }}>
-        Production applications serving real users, with secure authentication, role-based access control, and automated deployment pipelines.
+        Applications I built and deployed, with secure login, role-based access and real users.
       </motion.p>
       <div className="stack">{featured.map((p, i) => <Stack key={p.title} p={p} i={i} />)}</div>
       <motion.h3 className="h3" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Additional Projects</motion.h3>
@@ -113,9 +113,9 @@ export function Work() {
 export function Portal() {
   return (
     <section className="section w">
-      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>One unified portal inside the HRMS</motion.h2>
+      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Three apps, one login</motion.h2>
       <motion.p className="intro" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.1 }}>
-        The HRMS, OPS and the Invoice and CRM system work as one portal. I built the OPS and Invoice/CRM frontends inside the HRMS and connected them to the live backends with SSO token authentication. Employees are matched by email and employee ID, and an admin grants access with one click.
+        The HRMS, OPS portal and Invoice/CRM used to be separate sites with separate logins. I built the OPS and Invoice/CRM frontends inside the HRMS and connected them to the live backends with SSO tokens. An admin grants access with one click, matched by email and employee ID.
       </motion.p>
       <div className="portal">
         <motion.div className="node hub" initial={{ opacity: 0, scale: 0.9 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.6 }} whileHover={{ scale: 1.05 }}><strong>HRMS</strong><span>hrms.vjcoverseas.com, the sign-in hub</span></motion.div>
@@ -140,7 +140,7 @@ export function Process() {
   const scaleX = useTransform(scrollYProgress, [0, 1], [0, 1]);
   return (
     <section id="how" className="section w" ref={ref}>
-      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>From the first API to production</motion.h2>
+      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>How I build, end to end</motion.h2>
       <div className="process">
         <div className="rail"><motion.div className="fill" style={{ scaleX }} /></div>
         {steps.map(([t, d], i) => (
@@ -159,9 +159,9 @@ export function Process() {
 export function Skills() {
   return (
     <section id="skills" className="section w">
-      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Technical Skills</motion.h2>
+      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Skills</motion.h2>
       <motion.p className="intro" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.1 }}>
-        Technologies and tools I use to build production-ready applications.
+        What I use day to day to build and run production apps.
       </motion.p>
       <div className="skills-grid">
         {skills.map(([t, items], i) => (
@@ -172,7 +172,7 @@ export function Skills() {
         ))}
       </div>
       <motion.div className="card plain ai" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.4 }} whileHover={{ y: -5 }}>
-        <div><h3>AI & ML (Academic Focus)</h3><p>B.Tech in Computer Science with AI & ML specialization. Building AI-powered applications on top of full-stack systems.</p></div>
+        <div><h3>AI & ML (coursework)</h3><p>B.Tech in CSE (AI & ML). I've studied the fundamentals below and want to bring them into full-stack products.</p></div>
         <div className="tags">{aiTopics.map((x) => <motion.span key={x} whileHover={{ scale: 1.15, backgroundColor: 'rgba(59,130,246,0.3)' }} transition={{ duration: 0.2 }}>{x}</motion.span>)}</div>
       </motion.div>
     </section>
@@ -186,7 +186,7 @@ export function Experience() {
   return (
     <section id="experience" className="section w two" ref={ref}>
       <div>
-        <motion.h2 className="h3" initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Professional Experience</motion.h2>
+        <motion.h2 className="h3" initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Experience</motion.h2>
         <div className="timeline">
           <motion.i className="line" style={{ scaleY }} />
           <motion.div className="entry" initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.2 }} whileHover={{ x: 5 }}>
@@ -222,7 +222,7 @@ export function Experience() {
 export function Achievements() {
   return (
     <section className="section w">
-      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Additional Achievements</motion.h2>
+      <motion.h2 className="h2" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>Achievements</motion.h2>
       <div className="achievements-grid">
         {achievements.map((achievement, i) => (
           <motion.div key={i} className="achievement-card" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: i * 0.1 }} whileHover={{ y: -5 }}>
@@ -258,8 +258,8 @@ export function Contact() {
     <section id="contact" className="contact">
       <div className="w inner">
       <motion.div className="c-left" initial={{ opacity: 0, x: -40 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>
-        <h2>Let's discuss opportunities.</h2>
-        <p>Seeking full-time Full-Stack Software Engineer positions. Based in {profile.location}. Let's talk about how I can contribute to your team.</p>
+        <h2>Let's work together.</h2>
+        <p>I'm looking for a full-time Full Stack Developer role in Hyderabad, hybrid, or fully remote anywhere in India. Send a message and I'll reply quickly.</p>
         <div className="contact-details">
           <p><strong>Phone:</strong> {profile.phone}</p>
           <p><strong>Email:</strong> {profile.email}</p>

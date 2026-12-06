@@ -175,3 +175,8 @@ h1{font-size:clamp(38px,5vw,66px);margin-bottom:22px}
   .achievements-grid{grid-template-columns:1fr}
   .contact-info{font-size:13px}
 }
+
+.avail{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px}
+.num{color:var(--accent)}
+.title-line{letter-spacing:.01em}
+.hero h1{max-width:14ch}
