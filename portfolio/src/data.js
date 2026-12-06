@@ -29,15 +29,15 @@ export const featured = [
     image: `${base}images/hrms.jpg`,
     desc: 'Production HRMS for a multi-branch organization (Hyderabad and Bangalore) covering employee management, attendance, leave, break tracking, and payroll. Unified 3 applications (HRMS, Invoice, OPS) into a single portal using JWT-based SSO.',
     tags: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'JWT', 'SSO', 'RBAC', 'PM2', 'Nginx'],
-    part: 'Developed and deployed production HRMS, unified 3 applications into single portal with JWT-based SSO, integrated Meta lead sources into Invoice/CRM with round-robin assignment, built complete React.js frontend of OPS portal, implemented on-page SEO, built automated PDF generation using Puppeteer, and deployed with Hostinger, PM2, Nginx.',
+    part: 'Developed and deployed the production HRMS, unified the HRMS, Invoice, and OPS applications into a single portal with JWT-based SSO, built automated PDF generation (offer and experience letters) with Puppeteer, and deployed and maintained it with Hostinger, PM2, and Nginx.',
     href: 'https://hrms.vjcoverseas.com',
   },
   {
     title: 'VJC Invoice & CRM Platform',
     image: `${base}images/invoice-crm.jpg`,
     desc: 'Invoicing and CRM system with lead management and assignment, integrated within the HRMS portal for unified operations.',
-    tags: ['React', 'SSO', 'REST APIs', 'Token auth'],
-    part: 'Developed frontend integrated with HRMS, implemented SSO token authentication connecting to live backend, built admin workflows for one-click employee creation matched by email and employee ID.',
+    tags: ['React', 'SSO', 'REST APIs', 'Token auth', 'Meta Leads', 'Round-robin'],
+    part: 'Integrated Meta (Facebook/Instagram) lead sources into the CRM and implemented round-robin lead assignment across team members. Developed the frontend inside the HRMS, implemented SSO token authentication connecting to the live backend, and built admin workflows for one-click employee creation matched by email and employee ID.',
     href: 'https://invoice.vjcoverseas.com',
   },
   {
@@ -45,7 +45,7 @@ export const featured = [
     image: `${base}images/ops.jpg`,
     desc: 'Operations portal handling leads, audit trails, cases, and reports with frontend embedded in HRMS.',
     tags: ['SSO', 'Frontend', 'Postman', 'Hostinger', 'Git'],
-    part: 'Built frontend with SSO token login, implemented admin one-click employee access, tested APIs using Postman, deployed on Hostinger with Git version control.',
+    part: 'Built the complete React.js frontend (leads, audit, cases, and reports) with SSO token login, implemented admin one-click employee access, tested APIs using Postman, and deployed on Hostinger with Git version control.',
     href: 'https://ops.vjcoverseas.com',
   },
 ];
@@ -63,9 +63,9 @@ export const more = [
   {
     title: 'Elyon Global Technology Platform',
     image: `${base}images/elyon.jpg`,
-    desc: 'Responsive technology and workforce consulting platform with reusable React.js components integrated with Node.js/Express.js backend APIs. Deployed on GoDaddy.',
-    tags: ['React.js', 'Node.js', 'Express.js', 'REST APIs', 'GoDaddy'],
-    part: 'Developed and deployed responsive technology and workforce consulting platform with reusable React.js components integrated with Node.js/Express.js backend APIs. Implemented responsive UI layouts and service and recruitment workflows. Deployed on GoDaddy.',
+    desc: 'Responsive technology and workforce consulting website with service and recruitment workflows and Outlook integration. Deployed on GoDaddy.',
+    tags: ['React.js', 'Outlook Integration', 'Responsive UI', 'GoDaddy'],
+    part: 'Developed the responsive frontend with reusable React.js components, built the service and recruitment workflows and Outlook integration, and deployed and maintained the live website on GoDaddy.',
     href: 'https://elyonglobaltech.com',
     link: 'Visit live site',
   },
@@ -84,7 +84,7 @@ export const steps = [
   ['Authentication', 'JWT, bcrypt, RBAC, SSO'],
   ['APIs', 'REST APIs, Socket.IO'],
   ['Database', 'PostgreSQL'],
-  ['Deployment', 'Nginx, PM2, Hostinger'],
+  ['Deployment', 'Nginx, PM2, Hostinger, GoDaddy'],
 ];
 
 export const skills = [
@@ -92,7 +92,7 @@ export const skills = [
   ['Frontend', ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Responsive Web Design', 'On-Page SEO']],
   ['Backend & Database', ['Node.js', 'Express.js', 'REST APIs', 'Socket.IO', 'Puppeteer (PDF Generation)', 'PostgreSQL']],
   ['Authentication & Security', ['JWT', 'SSO Integration', 'bcrypt', 'RBAC']],
-  ['Deployment & Tools', ['Hostinger', 'Nginx', 'PM2', 'DNS Configuration', 'Git', 'GitHub', 'Postman', 'VS Code', 'Cursor', 'Claude', 'GitHub Copilot']],
+  ['Deployment & Tools', ['Hostinger', 'GoDaddy', 'Nginx', 'PM2', 'DNS Configuration', 'Git', 'GitHub', 'Postman', 'VS Code', 'Cursor', 'Claude', 'GitHub Copilot']],
 ];
 
 export const aiTopics = ['Supervised learning', 'Unsupervised learning', 'Neural networks', 'KNN'];
