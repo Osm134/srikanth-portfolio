@@ -11,7 +11,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/srikanth-jangeti-a3196b215/',
   github: 'https://github.com/Osm134',
   resume: `${base}Srikanth_Jangeti_Resume.pdf`,
-  photo: `${base}images/srikanth.jpg`,
+  photo: `${base}images/srikanth_portfolio_photo.jpg`,
 };
 
 export const stats = [
