@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { Reveal, CountUp, Media } from './ui';
 import { profile, stats, summary, featured, more, steps, skills, aiTopics, tech, experience, education, achievements } from '../data';
 
-const headline = 'Full Stack Developer building HR, CRM and recruitment platforms.'.split(' ');
+const headline = 'Full Stack Developer building web applications for real businesses.'.split(' ');
 
 export function Hero() {
   const { scrollY } = useScroll();
