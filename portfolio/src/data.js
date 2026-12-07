@@ -53,7 +53,7 @@ export const featured = [
 
 export const more = [
   {
-    title: 'VUTKALA Global',
+    title: 'VUTKALA Global Inc.',
     image: `${base}images/vutkala.jpg`,
     desc: 'A technology and recruitment platform with separate experiences for job seekers, recruiters and admins.',
     tags: ['React.js', 'Node.js', 'PostgreSQL'],
