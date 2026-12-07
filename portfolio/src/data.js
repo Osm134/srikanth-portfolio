@@ -3,7 +3,7 @@ const base = import.meta.env.BASE_URL;
 
 export const profile = {
   name: 'Srikanth Jangeti',
-  title: 'Full Stack Developer: React.js, Node.js, PostgreSQL',
+  title: 'React.js, Node.js, PostgreSQL | Hyderabad and remote across India',
   location: 'Hyderabad, India',
   availability: 'Open to full-time roles in Hyderabad, hybrid, or remote across India',
   phone: '+91-9951223734',

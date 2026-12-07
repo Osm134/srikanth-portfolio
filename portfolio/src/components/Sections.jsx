@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { Reveal, CountUp, Media } from './ui';
 import { profile, stats, summary, featured, more, steps, skills, aiTopics, tech, experience, education, achievements } from '../data';
 
-const headline = 'I build and ship production web apps.'.split(' ');
+const headline = 'Full Stack Developer building HR, CRM and recruitment platforms.'.split(' ');
 
 export function Hero() {
   const { scrollY } = useScroll();
@@ -21,7 +21,7 @@ export function Hero() {
         <h1>
           {headline.map((word, i) => (
             <motion.span key={i} className="word" initial={{ opacity: 0, y: 28, scale: 0.9 }} animate={{ opacity: 1, y: 0, scale: 1 }}
-              transition={{ delay: 0.3 + i * 0.06, duration: 0.6, ease: [0.2, 0.7, 0.2, 1] }}>{word}</motion.span>
+              transition={{ delay: 0.3 + i * 0.06, duration: 0.6, ease: [0.2, 0.7, 0.2, 1] }}>{word}{' '}</motion.span>
           ))}
         </h1>
         <motion.p className="title-line" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.9, duration: 0.6 }}>
