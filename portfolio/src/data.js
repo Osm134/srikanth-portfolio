@@ -71,6 +71,15 @@ export const more = [
     link: 'Visit live site',
   },
   {
+    title: 'Canada PR Landing Page',
+    image: `${base}images/canadaPR.png`,
+    desc: 'High-converting Google Ads landing page for Canada PR immigration services with lead capture form and ad-optimized layout.',
+    tags: ['React.js', 'Vite', 'CSS', 'Vercel', 'Google Ads', 'Responsive'],
+    part: 'Built and deployed the landing page myself: React frontend, conversion-focused copy and layout, and deployment on Vercel.',
+    href: 'https://canada-pr-sigma.vercel.app/',
+    link: 'Visit live page',
+  },
+  {
     title: 'HITS AI & ML Department Website',
     image: `${base}images/hits-aiml.jpg`,
     desc: 'College project: a department website where staff can add, edit and remove content.',
